@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/c89baa95-4036-49a1-8cc9-ef0b97e866b3" />
+<img width="360" height="360" alt="image" src="https://github.com/user-attachments/assets/c89baa95-4036-49a1-8cc9-ef0b97e866b3" />
 
 Introdução
 O Sistema de Controle de Estoque (SCE) é uma solução de software projetada para automatizar e otimizar a gestão de inventário de empresas e comércios. O sistema foca no monitoramento preciso da entrada e saída de produtos, permitindo um controle rigoroso sobre as quantidades disponíveis e o registro detalhado de fornecedores.
