@@ -1,5 +1,7 @@
 <img width="360" height="360" alt="image" src="https://github.com/user-attachments/assets/c89baa95-4036-49a1-8cc9-ef0b97e866b3"/>
 
+# Sistema de Controle de Estoque (SCE)
+
 **Equipe:** Grupo 16
 
 * **Alexandre Guersoni Dias Resende** - [Insira o papel no projeto]
@@ -8,7 +10,6 @@
 * **Kaique José Almeida Sena** - [Insira o papel no projeto]
 * **Raul Gustavo Calvacante Maia** - [Insira o papel no projeto]
 
-**Disciplina:** Processo de Desenvolvimento de Sistemas  
 
 ## Links do Projeto
 * **Repositório (GitHub):** [GabrielFDA7/controle-de-estoque](https://github.com/GabrielFDA7/controle-de-estoque)
