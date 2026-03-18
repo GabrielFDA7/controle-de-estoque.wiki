@@ -38,10 +38,14 @@ Para atender aos requisitos da disciplina e entregar uma solução funcional e r
 ---
 ## 4. Gestão de Requisitos e Organização (Jira)
 
-O trabalho foi mapeado no Jira através da seguinte estrutura:
-* **Épicos:** Definem os grandes módulos do sistema (ex: Módulo de Autenticação, Módulo de Inventário, Módulo de Relatórios).
-* **User Stories:** Requisitos descritos sob a ótica do usuário final para compor o Product Backlog.
-* **Tasks & Bugs:** Tarefas técnicas de modelagem, infraestrutura e correção de erros levantados durante os testes.
+O trabalho foi mapeado no Jira através da seguinte estrutura, refletindo as entregas do nosso backlog:
+* **Épicos e Planejamento:** Definem as fases iniciais e grandes módulos do sistema (ex: Criação do repositório `G16-1`, Definição de tecnologias `G16-2` e Escopo `G16-3`).
+* **User Stories:** Requisitos descritos sob a ótica do usuário final para compor o Product Backlog. Exemplos implementados:
+  * `G16-5`: Registro de novos produtos.
+  * `G16-7`: Lançamento de entrada de mercadorias.
+  * `G16-8`: Lançamento de saída de mercadorias.
+  * `G16-9`: Controle de fornecedores.
+* **Tasks:** Tarefas técnicas, administrativas ou de infraestrutura (ex: Separação de responsabilidades `G16-26`).
 
 ### Ciclo de Vida e Integração (Fluxo de Trabalho)
 O fluxo do nosso quadro Kanban foi definido para refletir o ciclo de desenvolvimento da equipe:
@@ -49,26 +53,28 @@ O fluxo do nosso quadro Kanban foi definido para refletir o ciclo de desenvolvim
 2. **In Progress:** Desenvolvimento ativo (código sendo implementado).
 3. **Code Review:** Código finalizado e submetido via Pull Request no GitHub, aguardando validação para evitar quebra de integração.
 4. **Done:** Funcionalidade validada e integrada na branch `main`.
-
 > **Nota sobre Rastreabilidade:** Os commits realizados no repositório utilizam o ID das tarefas do Jira (ex: `G16-12: Criação da tela de login`), garantindo o vínculo direto entre o código fonte e os requisitos ágeis.
 
 ---
 
 ## 5. Identidade Visual e Interface
 
-Abaixo, apresentamos as capturas de tela das principais funcionalidades implementadas conforme o avanço das Sprints:
-
-### Dashboard Principal
-*Visão geral do sistema e alertas de estoque.*
-![Dashboard Principal](insira-a-url-ou-caminho-da-imagem-aqui)
+Abaixo, apresentamos as capturas de tela das funcionalidades implementadas, divididas pelos módulos principais da aplicação:
 
 ### Cadastro de Produtos
-*Formulários de criação e edição das entidades de produto.*
-![Cadastro de Produtos](insira-a-url-ou-caminho-da-imagem-aqui)
+*Interface para inserção de novos itens no estoque, contendo campos diretos para Nome, Quantidade inicial e Preço.*
+![Tela de Cadastro](insira-a-url-da-imagem-de-cadastro-aqui)
 
-### Movimentações
-*Registro de fluxo de entrada por fornecedores e saída.*
-![Movimentações](insira-a-url-ou-caminho-da-imagem-aqui)
+### Consulta de Estoque
+*Exibição do inventário completo em formato de tabela (ID, Nome, Quantidade e Preço). Possui funcionalidade integrada de busca por nome e listagem geral.*
+![Tela de Consulta](insira-a-url-da-imagem-de-consulta-aqui)
+
+### Movimentações: Entrada
+*Módulo de Registro de Entrada de Mercadorias (indicador verde). A atualização do estoque é feita buscando o ID do Produto e somando a Quantidade de Entrada.*
+![Tela de Entrada](insira-a-url-da-imagem-de-entrada-aqui)
+
+### Movimentações: Saída
+*Módulo de Registro de Saída de Mercadorias (indicador vermelho). Utilizado para vendas ou baixas, subtraindo a Quantidade de Saída diretamente do inventário com base no ID do Produto.*
+![Tela de Saída](insira-a-url-da-imagem-de-saida-aqui)
 
 ---
-
