@@ -63,18 +63,18 @@ Abaixo, apresentamos as capturas de tela das funcionalidades implementadas, divi
 
 ### Cadastro de Produtos
 *Interface para inserção de novos itens no estoque, contendo campos diretos para Nome, Quantidade inicial e Preço.*
-![Tela de Cadastro](<img width="1557" height="958" alt="image" src="https://github.com/user-attachments/assets/9ba9ee2e-cea9-4b1e-84c0-eb1f206997da" />)
+&lt;img src="https://github.com/user-attachments/assets/9ba9ee2e-cea9-4b1e-84c0-eb1f206997da" alt="Tela de Cadastro" width="800" /&gt;
 
 ### Consulta de Estoque
 *Exibição do inventário completo em formato de tabela (ID, Nome, Quantidade e Preço). Possui funcionalidade integrada de busca por nome e listagem geral.*
-![Tela de Consulta](<img width="1556" height="956" alt="image" src="https://github.com/user-attachments/assets/b76b8717-6d5a-4810-b126-5f12fdfff037" />)
+&lt;img src="https://github.com/user-attachments/assets/b76b8717-6d5a-4810-b126-5f12fdfff037" alt="Tela de Consulta" width="800" /&gt;
 
 ### Movimentações: Entrada
 *Módulo de Registro de Entrada de Mercadorias (indicador verde). A atualização do estoque é feita buscando o ID do Produto e somando a Quantidade de Entrada.*
-![Tela de Entrada](<img width="1557" height="953" alt="image" src="https://github.com/user-attachments/assets/87d005b2-8a6e-4dda-82d8-3e5103608ee5" />)
+&lt;img src="https://github.com/user-attachments/assets/87d005b2-8a6e-4dda-82d8-3e5103608ee5" alt="Tela de Entrada" width="800" /&gt;
 
 ### Movimentações: Saída
 *Módulo de Registro de Saída de Mercadorias (indicador vermelho). Utilizado para vendas ou baixas, subtraindo a Quantidade de Saída diretamente do inventário com base no ID do Produto.*
-![Tela de Saída](<img width="1559" height="957" alt="image" src="https://github.com/user-attachments/assets/df08d026-cca8-400d-ac4a-700a291798f3" />)
+&lt;img src="https://github.com/user-attachments/assets/df08d026-cca8-400d-ac4a-700a291798f3" alt="Tela de Saída" width="800" /&gt;
 
 ---
