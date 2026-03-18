@@ -4,11 +4,11 @@
 
 **Equipe:** Grupo 16
 
-* **Alexandre Guersoni Dias Resende** - [Insira o papel no projeto]
-* **Gabriel** - [Insira o papel no projeto]
-* **Italo Carlos de Paula Gomes** - [Insira o papel no projeto]
-* **Kaique José Almeida Sena** - [Insira o papel no projeto]
-* **Raul Gustavo Calvacante Maia** - [Insira o papel no projeto]
+* **Alexandre Guersoni Dias Resende** 
+* **Gabriel Faria de Angelis**
+* **Italo Carlos de Paula Gomes**
+* **Kaique José Almeida Sena**
+* **Raul Gustavo Calvacante Maia**
 
 
 ## Links do Projeto
