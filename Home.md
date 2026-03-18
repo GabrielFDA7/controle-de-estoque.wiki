@@ -36,11 +36,8 @@ Para atender aos requisitos da disciplina e entregar uma solução funcional e r
 * **Armazenamento:** Banco de dados estruturado para persistência rápida e segura das informações do inventário.
 
 ---
-## 4. Processo de Desenvolvimento e Metodologia
+## 4. Gestão de Requisitos e Organização (Jira)
 
-Para garantir entregas contínuas e alinhamento com os requisitos da disciplina, o projeto foi guiado pela metodologia **Scrum**, utilizando o **Jira** como ferramenta central de gestão e o **GitHub** para o controle de versão.
-
-### Organização no Jira
 O trabalho foi mapeado no Jira através da seguinte estrutura:
 * **Épicos:** Definem os grandes módulos do sistema (ex: Módulo de Autenticação, Módulo de Inventário, Módulo de Relatórios).
 * **User Stories:** Requisitos descritos sob a ótica do usuário final para compor o Product Backlog.
