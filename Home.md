@@ -21,7 +21,7 @@
 O Sistema de Controle de Estoque (SCE) é uma solução de software projetada para automatizar e otimizar a gestão de inventário de empresas e comércios. O sistema foca no monitoramento preciso da entrada e saída de produtos, permitindo um controle rigoroso sobre as quantidades disponíveis e o registro detalhado de fornecedores.
 
 A aplicação visa mitigar problemas comuns na gestão de estoque, como a falta de produtos essenciais para venda ou o excesso de itens parados que geram custos desnecessários, auxiliando gestores na tomada de decisões estratégicas baseadas em dados em tempo real.
-
+---
 ## 2. Motivação
 A escolha pelo desenvolvimento deste software surgiu da necessidade observada de muitos pequenos e médios empreendimentos que ainda realizam o controle de mercadorias de forma manual ou ineficiente.
 
@@ -53,7 +53,6 @@ O fluxo do nosso quadro Kanban foi definido para refletir o ciclo de desenvolvim
 2. **In Progress:** Desenvolvimento ativo (código sendo implementado).
 3. **Code Review:** Código finalizado e submetido via Pull Request no GitHub, aguardando validação para evitar quebra de integração.
 4. **Done:** Funcionalidade validada e integrada na branch `main`.
-> **Nota sobre Rastreabilidade:** Os commits realizados no repositório utilizam o ID das tarefas do Jira (ex: `G16-12: Criação da tela de login`), garantindo o vínculo direto entre o código fonte e os requisitos ágeis.
 
 ---
 
