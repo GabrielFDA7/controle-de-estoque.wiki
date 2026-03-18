@@ -28,8 +28,15 @@ A escolha pelo desenvolvimento deste software surgiu da necessidade observada de
 Optamos por este tema para aplicar os conceitos de Processo de Desenvolvimento de Software e a metodologia Scrum em um cenário de uso real, onde a organização dos dados e a agilidade nos processos impactam diretamente na saúde financeira do negócio. Além disso, o tema permite explorar uma arquitetura robusta orientada a objetos para lidar com entidades como Produtos, Movimentações e Fornecedores.
 
 ---
+## 3. Tecnologias Utilizadas
 
-## 3. Processo de Desenvolvimento e Metodologia
+Para atender aos requisitos da disciplina e entregar uma solução funcional e robusta, o projeto foi desenvolvido com as seguintes bases:
+* **Linguagem:** **Java**, utilizando fortemente os princípios de Programação Orientada a Objetos (POO) para garantir o encapsulamento e a separação clara entre as regras de negócio e a interface.
+* **Interface Gráfica:** Desenvolvida nativamente para desktop, priorizando um design moderno com tema escuro (Dark Mode) e navegação intuitiva por abas.
+* **Armazenamento:** Banco de dados estruturado para persistência rápida e segura das informações do inventário.
+
+---
+## 4. Processo de Desenvolvimento e Metodologia
 
 Para garantir entregas contínuas e alinhamento com os requisitos da disciplina, o projeto foi guiado pela metodologia **Scrum**, utilizando o **Jira** como ferramenta central de gestão e o **GitHub** para o controle de versão.
 
@@ -50,7 +57,7 @@ O fluxo do nosso quadro Kanban foi definido para refletir o ciclo de desenvolvim
 
 ---
 
-## 4. Identidade Visual e Interface
+## 5. Identidade Visual e Interface
 
 Abaixo, apresentamos as capturas de tela das principais funcionalidades implementadas conforme o avanço das Sprints:
 
