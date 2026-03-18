@@ -1,6 +1,14 @@
 <img width="360" height="360" alt="image" src="https://github.com/user-attachments/assets/c89baa95-4036-49a1-8cc9-ef0b97e866b3"/>
 
-**Equipe:** G16  
+**Equipe:** Grupo 16
+*5. Integrantes - Equipe G16
+
+* **Alexandre Guersoni Dias Resende** - [Insira o papel no projeto]
+* **Gabriel** - [Insira o papel no projeto]
+* **Italo Carlos de Paula Gomes** - [Insira o papel no projeto]
+* **Kaique José Almeida Sena** - [Insira o papel no projeto]
+* **Raul Gustavo Calvacante Maia** - [Insira o papel no projeto]
+
 **Disciplina:** Processo de Desenvolvimento de Sistemas  
 
 ## Links do Projeto
@@ -60,7 +68,3 @@ Abaixo, apresentamos as capturas de tela das principais funcionalidades implemen
 
 ---
 
-## 5. Integrantes - Equipe G16
-* **Gabriel** - [Insira o papel no projeto]
-* **[Nome do Integrante]** - [Insira o papel no projeto]
-* **[Nome do Integrante]** - [Insira o papel no projeto]
